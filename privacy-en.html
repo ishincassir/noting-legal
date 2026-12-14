@@ -9,29 +9,28 @@
 </style></head><body>
 <p class="meta"><a href="privacy.html">中文</a> · <a href="terms-en.html">Terms of Use</a> · <a href="index.html">Home</a></p>
 <h1>Privacy Policy</h1>
-<p class="meta">Noting: AI To-Do &amp; Planner · Updated: 10 November 2026</p>
-<p>Noting turns what you say into tasks, lists and goals. No account, no ads, no tracking. Your tasks stay on your device and in your own iCloud. While Noting AI is on, the text you give Noting to organize or ask about is sent to an AI service to process (section 5); you can turn it off in Settings at any time.</p>
+<p class="meta">Noting: Voice To-Do &amp; Planner · Updated: 14 December 2026</p>
+<p>Noting is a 100% offline personal to-do and planning app that uses deterministic on-device rules to turn what you say or type into tasks, schedules, lists and plans. The app contains <strong>no cloud AI, no large language models, and no developer servers</strong>. No account, no ads, and no tracking. Your data stays on your device and in your own private iCloud.</p>
 <h2>1. What we do not collect</h2>
-<p>The app needs no sign-up. The developer does not collect your name, contacts, location or usage analytics. The app contains no third-party advertising or analytics code.</p>
+<p>No sign-up is required. The developer does not collect your name, contacts, location, device identifiers or usage analytics. The app contains no third-party advertising, analytics or cloud model SDKs, and no developer server ever receives your tasks or notes.</p>
 <h2>2. Where your data is kept</h2>
-<p>Your tasks, lists, goals and settings are stored on your device. If you are signed in to iCloud, they sync between your devices on the same Apple ID through your own private iCloud database, held by Apple and not accessible to the developer. What Noting learns from your use (for example when you usually do a kind of task, or which suggestions you skipped when planning) also syncs between your devices through your iCloud key-value storage, again without passing through the developer.</p>
-<h2>3. Microphone, speech recognition and recordings</h2>
-<p>The microphone is used only while you hold the talk button (or after you start Noting from Siri, the Action button, a widget or the lock-screen control, until you tap Done). Speech is turned into text with Apple's on-device speech recognition. The recording is kept on this device only, so you can play it back next to the task; it is not synced or uploaded, and recordings older than 30 days that no open task uses are deleted automatically.</p>
-<h2>4. Sharing and importing from Reminders</h2>
-<p>Text or links you send to Noting with the Share button in another app are kept on your device (in local storage shared by the app and its extension) and organized into tasks the next time you open Noting. When you choose "Import from Reminders" in Settings, Noting asks for access to Reminders, reads only your open reminders and copies them into Noting; Reminders itself is not changed, and none of it is sent to the developer.</p>
-<h2>5. Noting AI</h2>
-<p>Noting AI is on by default and can be turned off in Settings at any time. While it is on, the text needed for a request is sent over HTTPS to Noting's relay server, which forwards it to a large language model service (DeepSeek) and returns the result to you. This happens when something you say or type is more than the built-in rules can read on their own (automatic organizing), and when you use an AI feature (plan my day, break into steps, draft a reply, ask, weekly review). The text sent is what you typed or said as text, the task, list or goal the request is about, and, if it helps, short notes from your Memory. Audio recordings are never sent. With Noting AI off, all organizing is done by the rules on your device.</p>
-<p>The relay runs on Cloudflare, and on a server in mainland China for users there. It does not store the content of your requests or the answers. To enforce the daily allowance it keeps a counter tied to a random identifier generated on your device (not your name, Apple ID or advertising identifier); for Noting Pro subscribers the counter is tied to an anonymous subscription identifier taken from Apple's signed transaction. The language model provider processes the text under its own terms and privacy policy.</p>
-<h2>5b. Notifications</h2>
-<p>Reminders are scheduled and delivered locally by your device, with no push server of ours. You can turn them off in system settings at any time.</p>
-<h2>6. Purchases</h2>
-<p>Noting Pro is an auto-renewing subscription handled by Apple. The developer never sees your payment details; the app only sends Apple's signed proof of an active subscription to Noting's relay so the higher daily allowance applies.</p>
-<h2>7. Children</h2>
+<p>Your tasks, steps, lists, projects, schedules, optional photo attachments and preferences are stored locally on your device. When you unlock Noting Pro and sign in to iCloud, they sync across your devices on the same Apple ID through your own private iCloud database (CloudKit), held by Apple and inaccessible to the developer. Personal voice corrections and planning preferences you teach Noting also sync solely via your private iCloud key-value storage.</p>
+<h2>3. Microphone, on-device speech recognition and recordings</h2>
+<p>The microphone is used only while you hold the talk button (or after starting Noting via Siri, the Action button, a widget or Lock Screen control until you tap Done). Speech is transcribed on-device using Apple's speech recognition framework and parsed locally by built-in deterministic rules. Audio recordings stay on this device only so you can play them back next to the task; they are never synced or uploaded, and recordings older than 30 days not linked to an open task are deleted automatically.</p>
+<h2>4. System permissions (Calendar, Reminders, Photos, Share &amp; Notifications)</h2>
+<p><b>Apple Calendar:</b> Only with your permission, Noting reads today's events to show open time and clash warnings, and optionally writes timed tasks to your calendar—all locally on your device.<br>
+<b>Apple Reminders:</b> Only when you choose to import or enable two-way sync, Noting reads and syncs open reminders locally without sending anything to the developer.<br>
+<b>Photos &amp; attachments:</b> Only when you attach an image to a task, Noting accesses the selected photo, compresses it locally, and stores it on-device and in your private iCloud.<br>
+<b>Share Extension:</b> Text, links or images shared from other apps are stored locally in the app's App Group container and organized on-device the next time you open Noting.<br>
+<b>Notifications &amp; alarms:</b> Reminders, Live Activities and exact-time alerts (AlarmKit) are scheduled and triggered locally by your device with no push server. You can turn them off in system Settings at any time.</p>
+<h2>5. Purchases &amp; subscriptions</h2>
+<p>Noting includes a free starter edition, and Noting Pro offers both a Yearly subscription (with a 7-day free trial for eligible new users) and a Lifetime one-time purchase. All payments and entitlement checks are handled directly by Apple via StoreKit; the developer never sees your payment details and no receipt data is sent to any external server.</p>
+<h2>6. Children</h2>
 <p>Noting is a general productivity app and is not directed at children under 13.</p>
-<h2>8. Deleting your data</h2>
+<h2>7. Deleting your data</h2>
 <p>Deleting the app deletes the data on your device. The iCloud copy can be removed in Settings › [your name] › iCloud › Manage Storage › Noting.</p>
-<h2>9. Changes</h2>
-<p>If this policy changes we will update the date on this page.</p>
-<h2>10. Contact</h2>
+<h2>8. Changes</h2>
+<p>If this policy changes, we will update the date at the top of this page.</p>
+<h2>9. Contact</h2>
 <p>Questions: <a href="mailto:xuyn0755@gmail.com">xuyn0755@gmail.com</a></p>
 </body></html>
